@@ -1,0 +1,19 @@
+BIG SMOKE 5.6 — د Android او iPhone جوړولو فایلونه
+
+دا پروژه د BIG SMOKE 5.6 اصلي لوبه د Capacitor له لارې Android او iOS ته برابروي.
+
+Android:
+1) دا ZIP د GitHub په Repository کې پورته کړئ.
+2) GitHub Actions ته لاړ شئ او BIG SMOKE Android Build انتخاب کړئ.
+3) Run workflow ووهئ.
+4) د Build تر بشپړېدو وروسته د Artifacts برخه کې BIG-SMOKE-Android-debug-APK ډاونلوډ کړئ.
+5) APK په Android موبایل کې نصبېدای شي (د ازموینې نسخه ده، Play Store نسخه نه ده).
+
+iPhone:
+1) همدا Repository د macOS/Xcode په چاپېریال کې Build ته اړتیا لري.
+2) د BIG SMOKE iOS Build (unsigned) workflow د Simulator لپاره دی؛ د واقعي iPhone نصب او App Store لپاره Apple Developer signing او provisioning ته اړتیا ده.
+
+مهم:
+- دا ZIP د Build سرچینه او اتومات CI فایلونه لري؛ APK او IPA لا پکې نه دي، ځکه دلته Android SDK/Xcode build نه دی اجرا شوی.
+- آنلاین سرور جلا deploy ته اړتیا لري؛ دا موبایل wrapper یوازې د لوبې client شاملوي.
+- د وروستي نصب مخکې په حقیقي موبایلونو کې ازموینه وکړئ.
