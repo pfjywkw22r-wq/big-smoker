@@ -1,5 +1,11 @@
-BIG SMOKE 5.6 Mobile Build Pack
-اصلي لوبه: client/index.html
-موبایل wrapper: Capacitor 6
-د Android او iOS لپاره د build workflows او لارښود شامل دي.
-د کارولو لپاره MOBILE_BUILD_GUIDE_PASHTO.txt ولولئ.
+BIG SMOKE iPhone workflow patch
+
+دا یوازې د iOS Simulator لپاره build جوړوي؛ signed IPA نه دی او په عادي iPhone کې نه نصبېږي.
+د iPhone لپاره د نصب وړ IPA/TestFlight نسخه د Apple signing certificates او provisioning
+profile ته اړتیا لري (عموماً Apple Developer حساب).
+
+دا فایل په GitHub کې په دې مسیر کې upload کړئ:
+.github/workflows/ios-build.yml
+
+یادونه: workflow اوس index.html او څو icon/manifest فایلونه client/ ته کاپي کوي.
+که لوبه نور assets، ماډلونه یا غږونه لري، باید هغه هم client/ ته کاپي شي.
